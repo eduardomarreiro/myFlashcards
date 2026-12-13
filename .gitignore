@@ -1,0 +1,8 @@
+conversations/
+out/
+.cache/
+__pycache__/
+.pytest_cache/
+# Seus cartões ficam só no seu computador; apenas o exemplo é versionado.
+cards/en/*
+!cards/en/2000-01-01-exemplo.json

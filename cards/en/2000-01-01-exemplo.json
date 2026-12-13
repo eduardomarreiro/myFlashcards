@@ -1,0 +1,35 @@
+{
+  "conversation": "2000-01-01-exemplo",
+  "notes": [
+    {
+      "id": "01",
+      "english": "I **have been studying** English for two years.",
+      "portuguese": "Estudo inglês há dois anos.",
+      "context": "apresentando-se em um curso",
+      "also": "I've been learning English for two years.",
+      "you_said": "I study English since two years",
+      "tip": "ação que continua até agora: present perfect + for (duração)",
+      "category": "correção"
+    },
+    {
+      "id": "02",
+      "english": "Could you **turn down** the music, please?",
+      "portuguese": "Pode abaixar a música, por favor?",
+      "context": "pedindo um favor em casa",
+      "also": "Would you mind turning the music down?",
+      "you_said": "",
+      "tip": "turn down = abaixar o volume; turn up = aumentar",
+      "category": "phrasal verb"
+    },
+    {
+      "id": "03",
+      "english": "Let's **call it a day**.",
+      "portuguese": "Vamos encerrar por hoje.",
+      "context": "fim do expediente",
+      "also": "Let's wrap it up for today.",
+      "you_said": "",
+      "tip": "call it a day = parar o que se está fazendo por hoje",
+      "category": "expressão"
+    }
+  ]
+}
